@@ -48,9 +48,9 @@ Estudios de vegetación de pequeñas plantas de [[Carex]] documentan la presenci
 
 ====Asociación [[Caricion nigrae]]====
 El mismo estudio científico documenta la presencia de '''Parnassia palustris''' también en Caricion nigrae. La investigación señala específicamente que ''Parnassia palustris se encontró solo unas pocas veces en un área perturbada'' dentro del contexto de la comparación entre Caricion davallianae y Caricion nigrae, confirmando su presencia en ambas asociaciones<ref>[https://5dok.net/article/gedetailleerde-beschrijving-temporele-verschillen.rz308k7z {{ibidem}}]</ref>.
-= [TRES] Artículos en proceso (DOCUMENTANDO/TALLER)=
+=[TRES] Artículos en proceso (DOCUMENTANDO/TALLER)=
 
-= [DOS] Ideas para nuevos artículos (retales que voy capturando)=
+=[DOS] Ideas para nuevos artículos (retales que voy capturando)=
 ==[https://www.jolube.net/Habitat_Espana/documentos/9430.pdf Camarero, J. J., 2009. [[9430*]] Bosques montanos y subalpinos de [[Pinus uncinata]] (en sustratos yesosos o calcáreos) (*). En: VV.AA., Bases ecológicas preliminares para la conservación de los tipos de hábitat de interés comunitario en España. Madrid: Ministerio de Medio Ambiente, y Medio Rural y Marino. 64 p.]==
 
 :''No es tampoco raro encontrar el rododendro en el sotobosque de zonas de sustrato calizo donde la elevada pendiente y la pluviosidad permiten un lavado del terreno acidificándolo y adquiriendo el suelo unas condiciones similares a las observadas sobre sustratos silíceos'' [9430*:11] 
@@ -120,6 +120,20 @@ El [[étimo]] o palabra roble procede del latín [[Robur]] que significa robusto
 Y Aquí, algo parecido a las ideas o retazos, notas sueltas:
 
 =[UNO] NOTAS (muy) SUELTAS=
+==[[Helleborus viridis]] ([http://plants.usda.gov/core/profile?symbol=HEVI HEVI; USDA]) [
+https://es.wikipedia.org/wiki/Usuario:Jes%C3%BAs_Alba_Svitil/Taller/Proyectos#Helleborus_viridis_(HEVI;_USDA)==
+* Aparece en el dominio supraforestal o roquedo con suelo más o menos profundo sobre calizas.
+* Introducida en Estados Unidos
+
+:''Bosques frescos aclarados, setos y prados pedregosos; preferentemente calcícola; 0-2000 m. I-V. W de Europa. Pirineos, Cordillera Cantábrica, Sistema Ibérico soriano y Cadena Costero-Catalana''
+<hr>
+:::::::::::[http://www.floraiberica.es/floraiberica/texto/pdfs/01_036_01_Helleborus.pdf Flora Ibérica vol. XXXVI RANUNCULACEAE p.217]
+
+
+:''Mercurialietalia perennis Gillet 1986 ex Julve 1993 - sous-bois herbacés médio-européens, basophiles'' 
+<hr>
+:::::::::::[https://www.tela-botanica.org/bdtfx-nn-75164-synthese Tela botánica > eFlore L'encyclopédie botanique collaborative]
+
 ==[[Avalanchas]]==
 :''En algunas laderas de fuerte pendiente de los grandes macizos del Pirineo central, el fenómeno de las avalanchas se ha visto aumentado por el abandono de laderas herbosas del piso supraforestal, por encima de los pinares de pino negro. Al no pastarse extensas formaciones de [[Festuca eskia]] en laderas empinadas, esta gramínea forma cepellones con las hojas curvadas hacia abajo, que quedan aplastadas por la nieve, pero que no ejercen de anclaje puesto que ofrecen menos fricción que si estuviesen pastadas, ya que entonces los restos foliares quedan erectos y la nieve no desliza sobre ellos tan fácilmente. Las consecuencias son una mayor frecuencia de avalanchas y por consiguiente de destrucción de pinar de pino negro''<ref>https://www.aragon.es/documents/20127/674325/9430_HIC_ALP.pdf/0dd904f5-6a26-84dc-ae4f-6e778bdc3b6d Manual de Gestión del Hábitat: Ficha de manejo y conservación. Gobierno de Aragón, mayo 2010</ref>
 
