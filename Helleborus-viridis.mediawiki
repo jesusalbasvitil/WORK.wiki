@@ -1,9 +1,9 @@
-1. The texts are not referenced using the <ref></ref> structure and the final section: <references />
+<pre>1. The texts are not referenced using the <ref></ref> structure and the final section: <references />
 2. Go into more depth with the analysis of the information in the links and, above all, with the importance of H. viridis in relation to phytosociological associations and indicator or characteristic species.
 3. I don't give a damn about the "general public."
 Rewrite it.
 Convert to wiki
-There are no links to every claim made. It's not clear where these claims come from. Redo
+There are no links to every claim made. It's not clear where these claims come from. Redo</pre>
 
 {{Ficha de taxón
 | name = Helleborus viridis
@@ -24,22 +24,19 @@ There are no links to every claim made. It's not clear where these claims come f
 
 == Descripción ==
 
-''Helleborus viridis'' es una geófita rizomatosa de 20-40 cm de altura, con hojas palmaticompuestas persistentes y flores verde pálido que emergen en antesis invernal-primaveral temprana.<ref name="gillet1986"/> Los folíolos presentan margen aserrado y nervación palmada característica.<ref name="bolos1967">Bolòs, O. de (1967). ''Comunidades vegetales de las comarcas próximas al litoral situadas entre los ríos Llobregat y Segura''. Instituto de Estudios Pirenaicos.</ref> La especie muestra una estrategia fenológica adaptada a los bosques caducifolios, con floración previa al desarrollo del dosel arbóreo.<ref name="julve1993">Julve, P. (1993). ''Synopsis phytosociologique de la France (communautés de plantes vasculaires)''.</ref>
+''Helleborus viridis'' es una geófita rizomatosa de 20-40 cm de altura, con hojas palmaticompuestas persistentes y flores verde pálido que emergen en antesis invernal-primaveral temprana.<ref name="gillet1986"/> Los folíolos presentan margen aserrado y nerviación palmada característica.<ref name="bolos1967">Bolòs, O. de (1967). ''Comunidades vegetales de las comarcas próximas al litoral situadas entre los ríos Llobregat y Segura''. Instituto de Estudios Pirenaicos.</ref> La especie muestra una estrategia [[fenológica]] adaptada a los bosques caducifolios, con '''floración previa al desarrollo del dosel arbóreo'''.<ref name="julve1993">Julve, P. (1993). ''Synopsis phytosociologique de la France (communautés de plantes vasculaires)''.</ref>
 
 == Distribución y hábitat ==
 
-La especie presenta una distribución europea occidental, con poblaciones en España (principalmente Pirineos y cordilleras norteñas), Francia, Italia, Suiza, Austria y región balcánica.<ref name="bolos1967"/> En territorio ibérico, ''H. viridis'' se encuentra restringida a los pisos bioclimáticos montano y colino superior.<ref name="julve1991"/>
+La especie presenta una distribución europea occidental, con poblaciones en España (principalmente Pirineos y cordilleras norteñas), Francia, Italia, Suiza, Austria y región balcánica.<ref name="bolos1967"/> En territorio ibérico, '''H. viridis''' se encuentra restringida a los pisos bioclimáticos montano y colino superior.<ref name="julve1991"/>
 
-''Helleborus viridis'' coloniza preferentemente suelos carbonatados, húmedos y con alta disponibilidad de materia orgánica, desarrollándose en condiciones de semi-umbría características del sotobosque de hayedos y bosques mixtos caducifolios.<ref name="gillet1986"/><ref name="tela-botanica"/>
+'''Helleborus viridis''' coloniza preferentemente suelos carbonatados, húmedos y con alta disponibilidad de materia orgánica, desarrollándose en condiciones de semi-umbría características del sotobosque de hayedos y bosques mixtos caducifolios.<ref name="gillet1986"/><ref name="tela-botanica"/>
 
-== Significado fitosociológico ==
+== Significado fitosociológico y valor como especie característica ==
 
-=== Valor como especie característica ===
-
-''Helleborus viridis'' presenta un elevado valor diagnóstico en la caracterización de comunidades forestales específicas.<ref name="julve1991"/> Su presencia indica condiciones edáficas particulares (suelos basófilos, húmedos, con horizontes orgánicos bien desarrollados) y microclimáticas estables propias de bosques maduros.<ref name="gillet1986"/>
+''Helleborus viridis'' presenta un elevado valor diagnóstico en la caracterización de comunidades forestales específicas.<ref name="julve1991"/> Su presencia indica condiciones edáficas particulares (suelos basófilos, húmedos, con horizontes orgánicos bien desarrollados) [[y microclimáticas estables propias de bosques maduros]].<ref name="gillet1986"/>
 
 === Asociaciones vegetales ===
-
 La especie actúa como taxón característico y diferencial en diversas asociaciones fitosociológicas:<ref name="julve1993"/>
 
 ==== Sorbo ariae-Fagetum sylvaticae ====
