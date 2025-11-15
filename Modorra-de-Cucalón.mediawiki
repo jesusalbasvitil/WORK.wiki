@@ -1,0 +1,64 @@
+{{Infobox mountain
+| name = Modorra de Cucalón
+| other_name = La Modorra, Pico Modorra
+| photo = La Modorra34.JPG
+| photo_caption = La Modorra, punto más alto de la Sierra de Cucalón. (autor: Xufanc, Commons)
+| elevation_m = 1480.484
+| location = Cucalón, Teruel, Aragón, España
+| range = Sierra de Cucalón, Sistema Ibérico
+| coordinates = {{coord|41.085|N|1.216|W|display=inline,title|region=ES-TE}}
+}}
+
+'''Modorra de Cucalón''' (también «La Modorra» o «Pico Modorra») es la cumbre más alta de la sierra de Cucalón, en el término municipal de Cucalón (comarca del Jiloca, provincia de Teruel, Aragón, España). El vértice geodésico del Instituto Geográfico Nacional registra una altitud de **1 480,484 m**.<ref>{{cite web |title=Reseña Vértice Geodésico - Modorra |url=https://datos-geodesia.ign.es/Red_Geodesica/Hoja0466/046604.pdf |publisher=Instituto Geográfico Nacional |access-date=15 November 2025}}</ref>
+
+== Flora y fauna ==
+La vegetación y fauna de la Modorra reflejan la heterogeneidad litológica (calizas y materiales paleozoicos), la continentalidad climática y el gradiente altitudinal desde las faldas hasta la cumbre. A continuación se desarrollan por separado la flora (con fitosociología y piso bioclimático deducido) y la fauna (con citas de especies concretas y fuentes recientes).
+
+=== 3.1 Flora ===
+
+==== 3.1.1 Comunidades vegetales y fitosociología ====
+El estudio fitosociológico de referencia es Ferrer Plou (1993), que inventarió las asociaciones vegetales de las sierras de Herrera, Cucalón y Fonfría. En la Modorra y su entorno se documentan, entre otras, las siguientes formaciones:<ref>{{cite book |last=Ferrer Plou |first=Javier |year=1993 |title=Flora y vegetación de las Sierras de Herrera, Cucalón y Fonfría |publisher=Diputación General de Aragón. Departamento de Agricultura, Ganadería y Montes |location=Zaragoza |url=https://jolube.wordpress.com/wp-content/uploads/2008/04/ferrer_1993-3_final.pdf |access-date=15 November 2025}}</ref>
+
+* **Marojales / rebollares** — dominados por _Quercus pyrenaica_ y _Quercus faginea_, respectivamente; presentes en cotas medias-altas. <ref name="Ferrer1993" />
+* **Sabinares** — parches abiertos de _Juniperus thurifera_ en enclaves secos y expuestos. <ref name="Ferrer1993" />
+* **Matorrales termófilos y jarales** — en laderas bajas y claras soleadas; especies mediterráneas de matorral. <ref name="Ferrer1993" />
+* **Vegetación riparia y humedales temporales** — carrizales y asociaciones hidrófilas en charcas y tramos con humedad estacional. <ref name="Ferrer1993" />
+
+==== 3.1.2 Piso bioclimático (interpretación) ====
+A partir de la distribución altitudinal de las comunidades y de la altitud de la Modorra (~1 480 m), se deduce la siguiente zonación aproximada:
+
+* **Piso supramediterráneo / mesomediterráneo** (hasta ≈700–1 000 m): carrascales y matorrales termófilos.<ref name="Ferrer1993" />
+* **Piso oromediterráneo (bajo–medio)** (≈1 100–1 480 m): quejigales (_Quercus faginea_), marojales (_Q. pyrenaica_) y sabinares; la cumbre de la Modorra se integra en este ámbito bioclimático local.<ref name="Ferrer1993" />
+
+(Clasificación y límites interpretativos sujetos a criterios fitoclimáticos y a series instrumentales climáticas regionales — AEMET / estaciones locales — para ajuste fino).<ref>{{cite web |title=Estaciones y series climáticas — AEMET |url=https://www.aemet.es/ |publisher=AEMET |access-date=15 November 2025}}</ref>
+
+==== 3.1.3 Especies vegetales destacadas ====
+Ejemplos representativos citados en inventarios y trabajos regionales:
+
+* _Quercus pyrenaica_, _Quercus faginea_, _Juniperus thurifera_, _Quercus ilex_ (en cotas más bajas), _Phillyrea angustifolia_, géneros herbáceos como _Viola_ spp. y _Carex_ spp.<ref name="Ferrer1993" />  
+
+Para un catálogo exhaustivo véase Ferrer Plou (1993) y los inventarios del Mapa de Hábitats de Aragón.<ref>{{cite web |title=Bibliografía para el Mapa de Hábitats de Aragón |url=https://www.jolube.net/pub/Benito_2010_MHA_LM_13.pdf |publisher=Mapa de Hábitats de Aragón (bibliografía) |access-date=15 November 2025}}</ref>
+
+=== 3.2 Fauna ===
+
+==== 3.2.1 Inventarios y registros recientes ====
+Registros en portales de biodiversidad (GBIF/GBIF.es) y los inventarios comarcales proporcionan citas puntuales de vertebrados e invertebrados en la sierra de Cucalón; para análisis de tendencias conviene realizar descargas temporales de ocurrencias y cruces espaciales con el polígono 5 km alrededor de la cumbre.<ref>{{cite web |title=GBIF Occurrence Search |url=https://www.gbif.org/occurrence/search |publisher=GBIF |access-date=15 November 2025}}</ref>
+
+==== 3.2.2 Especies de interés (selección) ====
+* **Aves**: rapaces y aves rupícolas (citas de buitres y rapaces) y comunidades de aves de matorral.<ref>{{cite web |title=Serranías de Cucalón — Comarca del Jiloca |url=https://www.jiloca.es/patrimonio/serranias-de-cucalon/ |publisher=Comarca del Jiloca |access-date=15 November 2025}}</ref>  
+* **Mamíferos**: registros de _Vulpes vulpes_, _Meles meles_ y _Sus scrofa_ en inventarios comarcales.<ref name="Jiloca" />  
+* **Anfibios y reptiles**: anuros ligados a masas de agua temporales en el término; consultarse GBIF y memorias ambientales regionales para citas puntuales.<ref>{{cite web |title=Registros de biodiversidad — GBIF.ES |url=https://registros.gbif.es/ |publisher=GBIF.ES |access-date=15 November 2025}}</ref>  
+* **Invertebrados**: lepidópteros de interés en hábitats montanos; documentación local cita mariposas de montaña en la zona.<ref name="Jiloca" />
+
+==== 3.2.3 Estado de conservación ====
+La sierra de Cucalón no goza de una protección integral autonómica estatal homogénea, aunque existen LICs y espacios de la Red Natura 2000 en áreas próximas; las memorias técnicas regionales y BOA recogen evaluaciones y procedimientos ambientales para proyectos en la zona.<ref>{{cite web |title=BOA — Resoluciones y trámites ambientales |url=https://www.boa.aragon.es/ |publisher=Boletín Oficial de Aragón |access-date=15 November 2025}}</ref>
+
+== Referencias ==
+{{Reflist}}
+
+== Enlaces externos ==
+* Instituto Geográfico Nacional — ficha del vértice geodésico Modorra. https://datos-geodesia.ign.es/Red_Geodesica/Hoja0466/046604.pdf  
+* Ferrer Plou, J. (1993) ''Flora y vegetación de las Sierras de Herrera, Cucalón y Fonfría''. PDF: https://jolube.wordpress.com/wp-content/uploads/2008/04/ferrer_1993-3_final.pdf  
+* Comarca del Jiloca — Serranías de Cucalón: https://www.jiloca.es/patrimonio/serranias-de-cucalon/  
+* Turismo de Aragón — PR-TE 43 Ascenso a la Modorra: https://senderosturisticos.turismodearagon.com/ruta/ficha/3015  
+* Wikimedia Commons — categoría Sierra de Cucalón (imagen La Modorra34.JPG): https://commons.wikimedia.org/wiki/File:La_Modorra34.JPG
